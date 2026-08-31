@@ -1,0 +1,6 @@
+{
+  "name": "Khulobaivan Portfolio & Creative Studio",
+  "description": "A showcase for photography, cinematography, design, creative publications, and document resources by Khulobaivan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
